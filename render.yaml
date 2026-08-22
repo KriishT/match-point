@@ -1,0 +1,20 @@
+# Render Blueprint — one-click deploy from the GitHub repo.
+services:
+  - type: web
+    name: match-point
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: ROSTER_SYNC_SECONDS
+        value: "30"
+      - key: ARCADE_API_KEY
+        sync: false
+      - key: ARCADE_USER_ID
+        sync: false
+      - key: MATCHPOINT_SHEET_ID
+        sync: false

@@ -1,0 +1,10 @@
+node_modules/
+client/dist/
+server/data/db.json
+server/data/db.json.*
+server/data/uploads/
+.env
+*.log
+screenshots/
+.vercel/
+.railway/

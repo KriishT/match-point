@@ -1,0 +1,33 @@
+{
+  "name": "match-point",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Match Point - see why a dog adoption might fail, before you swipe right.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "concurrently -n api,web -c cyan,magenta \"node server/index.js\" \"vite --config client/vite.config.js\"",
+    "build": "vite build --config client/vite.config.js",
+    "start": "node server/index.js",
+    "serve": "npm run build && node server/index.js",
+    "seed": "node server/lib/seed.js --force",
+    "smoke": "node scripts/smoke.js"
+  },
+  "dependencies": {
+    "@arcadeai/arcadejs": "^1.9.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "express": "^4.21.2",
+    "multer": "^2.2.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "vite": "^5.4.11",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "playwright": "^1.62.1"
+  }
+}
